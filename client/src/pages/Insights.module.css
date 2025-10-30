@@ -1,0 +1,146 @@
+/* src/pages/Insights.module.css */
+
+/* --- Page Layout --- */
+.pageWrapper { /* Wraps the entire content into a white card */
+    background-color: var(--color-white);
+    border-radius: var(--radius-xl);
+    padding: 40px; 
+    margin: 30px auto;
+    max-width: 1320px;
+    box-shadow: 0 4px 15px var(--color-shadow);
+}
+
+.pageHeading {
+    font-family: var(--font-heading);
+    font-size: 48px;
+    color: var(--color-primary); 
+    line-height: 1.1;
+    margin-bottom: 5px;
+}
+
+.pageSubHeading {
+    font-family: var(--font-body);
+    font-weight: 300; /* Inter-Light */
+    font-size: 24px;
+    color: var(--color-text-dark);
+    margin-bottom: 30px;
+}
+
+/* --- Insight Cards (The main content blocks) --- */
+.insightCard {
+    /* Subtle background/border from Figma */
+    background: linear-gradient(90deg, #F8FAFC 0%, #F1F5F9 100%);
+    border-radius: var(--radius-xl);
+    padding: 25px;
+    margin-bottom: 40px;
+    border: 3px solid var(--color-blue); 
+}
+
+/* Overriding the border for the Word Cloud card */
+.wordCloudCard {
+    border: none;
+    background: var(--color-white);
+    box-shadow: none; /* Remove shadow */
+    padding: 25px 0; /* Adjust padding */
+}
+
+.sectionTitle {
+    font-family: var(--font-body);
+    font-weight: 600; /* SemiBold */
+    font-size: 28px;
+    color: var(--color-text-dark);
+    margin-bottom: 20px;
+}
+
+/* --- Sentiment Analysis Bars --- */
+.sentimentItem {
+    margin-bottom: 25px;
+}
+
+.sentimentLabel {
+    display: flex;
+    justify-content: space-between;
+    font-family: var(--font-body);
+    font-weight: 500;
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.progressBarTrack {
+    height: 30px; /* Thicker bar from Figma */
+    background-color: var(--color-light-gray-bg);
+    border-radius: var(--radius-full);
+}
+
+.progressBarFill {
+    height: 100%;
+    border-radius: var(--radius-full);
+    transition: width 0.5s ease;
+}
+
+.positiveBar {
+    background-color: var(--color-positive); /* Figma Green */
+}
+.neutralBar {
+    background-color: var(--color-neutral); /* Figma Yellow */
+}
+.negativeBar {
+    background-color: var(--color-negative); /* Figma Red */
+}
+
+/* --- Word Cloud (Tags) --- */
+.tagCloud {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 10px 0;
+}
+
+.wordTag {
+    font-family: var(--font-body);
+    font-size: 24px; /* Larger font size for word cloud */
+    font-weight: 700; /* Bold/Heavy look */
+    color: var(--color-text-dark);
+    border-radius: var(--radius-full);
+    padding: 10px 30px;
+    /* Use the light pink border/background from Figma */
+    background-color: #fff5fb; 
+    border: 1px solid #f268af;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+/* --- Insight Message (The sparkle sentence) --- */
+.insightMessage {
+    font-size: 24px;
+    font-weight: 300;
+    color: var(--color-positive); /* Use positive color for good message */
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid var(--color-border-light);
+}
+
+.calendarLegend {
+    display: flex;
+    justify-content: center; /* Center the legend block */
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid var(--color-border-light); /* Separator line */
+    font-size: 18px; /* Slightly larger text */
+    font-weight: 500;
+}
+
+.legendItem {
+    margin: 0 15px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.legendDot {
+    height: 12px;
+    width: 12px;
+    border-radius: 50%;
+}
+
+.positiveDotBg { background-color: var(--color-positive); }
+.neutralDotBg { background-color: var(--color-neutral); }
+.negativeDotBg { background-color: var(--color-negative); }

@@ -1,0 +1,137 @@
+/* src/pages/PastEntries.module.css */
+
+.entriesContainer {
+  padding: 20px 0; /* Add padding to contain content */
+}
+
+.pageWrapper { /* <-- NEW STYLE: Wraps the entire content to put it on a white card */
+    background-color: var(--color-white);
+    border-radius: var(--radius-xl);
+    padding: 40px; 
+    margin: 30px auto;
+    max-width: 1320px;
+    box-shadow: 0 4px 15px var(--color-shadow);
+}
+
+.pageHeading {
+    font-family: var(--font-heading);
+    font-size: 48px;
+    color: #ec4899; /* CHANGE HEADING TO PINK/RED FROM FIGMA */
+    line-height: 1.1;
+    margin-bottom: 5px;
+}
+
+.pageSubHeading {
+    font-family: var(--font-body);
+    font-weight: 300;
+    font-size: 24px;
+    color: var(--color-text-dark);
+    margin-bottom: 30px;
+}
+
+/* --- Filter Bar Styling --- */
+.filterContainer {
+    display: flex;
+    justify-content: flex-end; /* Push filter to the right */
+    align-items: center;
+    margin-bottom: 40px;
+}
+.filterContainer select {
+    padding: 10px 20px;
+    border-radius: var(--radius-md);
+    border: 2px solid var(--color-border);
+    font-size: 20px;
+    font-weight: 500;
+}
+.filterContainer label {
+    font-size: 20px;
+    font-weight: 500;
+    margin-right: 15px;
+    color: var(--color-text-dark);
+}
+
+/* --- Entry Cards List --- */
+.entriesList {
+    display: flex;
+    flex-direction: column;
+    gap: 40px; /* Space between the entry cards */
+}
+
+.entryCard {
+    /* ... (background and border are fine) ... */
+    padding: 30px 40px; 
+    display: grid;
+    /* CHANGE GRID: 3 parts on left (date, text, tags), 1 part for emoji */
+    grid-template-columns: 5fr 1fr; 
+    grid-template-rows: auto auto auto;
+    align-items: flex-start;
+    gap: 10px 0; /* Add gap between rows/columns */
+    position: relative; 
+}
+
+/* Entry Date/Time */
+.entryDate {
+    /* ... (styling is mostly fine) ... */
+    color: #ec4899; /* Change to Pink from Figma */
+    margin-bottom: 0; /* Remove margin-bottom */
+    padding-top: 0;
+}
+
+/* Entry Description/Text */
+.entryCard p:first-of-type { /* Target the main description text */
+    grid-column: 1 / 2;
+    font-size: 24px; /* From Figma */
+    font-weight: 500; /* Medium weight */
+    color: var(--color-text-dark);
+    line-height: 1.4;
+    margin-bottom: 20px;
+}
+
+/* View All link */
+.viewAll {
+    font-size: 24px;
+    font-weight: 500;
+    color: var(--color-blue);
+    text-decoration: none;
+    margin-left: 10px;
+}
+
+/* Tags Container */
+.tagsContainer {
+    grid-column: 1 / 2;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+/* Individual Tag */
+.tag {
+    font-size: 22px;
+    font-weight: 400;
+    color: var(--color-text-dark);
+    background-color: var(--color-orange-bg); /* Light background */
+    border: 1px solid var(--color-orange-border); /* Subtle border */
+    border-radius: var(--radius-full); /* Fully rounded corners */
+    padding: 8px 20px;
+}
+
+.moodEmojiPlaceholder {
+    grid-column: 2 / 3; /* Right column */
+    grid-row: 1 / 4; /* Span all three rows */
+    font-size: 80px; 
+
+    /* --- PERFECT ALIGNMENT CHANGES --- */
+    display: flex; 
+    align-items: center; /* Center vertically */
+    justify-content: center; /* Center horizontally */
+
+    /* Ensure the container width is maximized for centering */
+    width: 100%; 
+    height: 100%;
+    /* --- END ALIGNMENT CHANGES --- */
+
+    color: var(--color-text-dark); 
+    padding: 0; /* Remove any residual padding that might shift it */
+    margin: 0;
+}

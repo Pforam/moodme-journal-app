@@ -1,0 +1,11 @@
+# Ignore all node_modules folders
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Ignore .env file in the server folder
+server/.env
+
+# Ignore other common files
+.DS_Store
+npm-debug.log

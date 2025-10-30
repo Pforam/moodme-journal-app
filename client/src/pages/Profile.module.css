@@ -1,0 +1,103 @@
+/* src/pages/Profile.module.css */
+
+/* --- Page Layout --- */
+.pageWrapper { 
+    background-color: var(--color-white);
+    border-radius: var(--radius-xl);
+    padding: 40px; 
+    margin: 30px auto;
+    max-width: 1320px;
+    box-shadow: 0 4px 15px var(--color-shadow);
+}
+
+.pageHeading {
+    font-family: var(--font-heading); /* Nerko One */
+    font-size: 48px;
+    color: var(--color-primary); 
+    line-height: 1.1;
+    margin-bottom: 5px;
+}
+
+.pageSubHeading {
+    font-family: var(--font-body);
+    font-weight: 300; /* Inter-Light */
+    font-size: 24px;
+    color: var(--color-text-dark);
+    margin-bottom: 30px;
+}
+
+/* --- Profile Sections (The main inner cards) --- */
+.sectionCard {
+    background-color: var(--color-card-bg-subtle); /* #f4f1ff */
+    border-radius: var(--radius-xl);
+    padding: 30px;
+    margin-bottom: 40px;
+}
+
+.infoCard {
+    /* Uses a different border style from Figma */
+    border: 2px solid var(--color-primary);
+    background-color: #f4f2ff; /* Slightly different background for the main info card */
+}
+
+.sectionTitle {
+    font-family: var(--font-body);
+    font-weight: 600;
+    font-size: 28px;
+    color: var(--color-text-dark);
+    margin-bottom: 25px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+/* --- Input Field Fix (Overriding Global .form-group) --- */
+.profileForm {
+    margin-top: 20px;
+}
+.profileForm .form-group {
+    /* Reduce vertical space for profile info fields */
+    margin-bottom: 20px;
+}
+
+/* --- Data Export Buttons --- */
+.exportGrid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.exportButton {
+    font-size: 20px;
+    font-weight: 700;
+    padding: 15px 30px;
+    border-radius: var(--radius-xl);
+    min-width: 150px;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.jsonButton {
+    background-color: var(--color-pink); /* #ec4899 */
+    color: var(--color-white);
+}
+
+.csvButton {
+    background-color: var(--color-green); /* #16c91d */
+    color: var(--color-white);
+}
+
+.pdfButton {
+    background-color: var(--color-blue); /* #448aff */
+    color: var(--color-white);
+}
+
+.saveSettingsButtonContainer {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px; /* Space above final button */
+    padding-bottom: 50px;
+}
+.saveSettingsButton {
+    max-width: 400px;
+    font-size: 28px;
+}

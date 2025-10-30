@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Nerko+One&display=swap');
+
+
+:root {
+
+  --font-body: 'Inter', sans-serif;
+  --font-heading: 'Nerko One', cursive; /* Used for 'Welcome to MoodME!' and big titles */
+  --font-logo: 'Fredoka One', cursive; /* Adding Fredoka One back for the logo based on image */
+  
+  /* Main Palette */
+  --color-bg: #c4b5fd;      /* Light purple page background */
+  --color-primary: #8b5cf6; /* Main dark purple */
+  --color-primary-light: #a78bfa; /* Lighter shade for gradients/hovers */
+  --color-primary-gradient: linear-gradient(90deg, #c4b5fd 0%, #a78bfa 50%, #8b5cf6 100%); /* Example gradient */
+  --color-white: #ffffff;
+  --color-black: #000000;
+
+  /* Text & UI Colors */
+  --color-text: #474747;      /* Default text gray */
+  --color-text-dark: #000000; /* Black for specific elements */
+  --color-text-light: #555555; /* Slightly lighter gray */
+  --color-placeholder: #cfcfcf;/* Input placeholder gray */
+  --color-border: #c4b5fd;    /* Light purple border */
+  --color-border-light: #DDDDDD;/* Lighter border for some elements */
+  --color-light-gray-bg: #efefef;/* Background for inactive toggles */
+  --color-card-bg: #ffffff;   /* Default card background */
+  --color-card-bg-subtle: #f4f1ff; /* Very light purple for profile sections */
+  --color-shadow: rgba(0, 0, 0, 0.1);
+  --color-shadow-purple: #8b5cf64c; /* Purple shadow for nav */
+  --color-shadow-blue: #448aff40;   /* Blue shadow for some cards */
+  --color-shadow-inset: #8b5cf640; /* Purple inset shadow for inputs */
+
+  /* Accent Colors */
+  --color-pink: #ec4899;      /* For dashboard chart border, etc. */
+  --color-pink-light: #f268af; /* Lighter pink for toggles */
+  --color-pink-gradient: linear-gradient(90deg, rgba(255, 166, 219, 1) 0%, rgba(243, 104, 176, 1) 48%, rgba(236, 72, 153, 1) 100%); /* Chart bars */
+  --color-blue: #448aff;      /* For borders/text on some dashboard cards */
+  --color-yellow: #ffc107;    /* For 'Today's Mood' card border */
+  --color-yellow-gradient: linear-gradient(112deg, rgba(254, 243, 199, 1) 0%, rgba(255, 218, 159, 1) 100%); /* Today's mood bg */
+  --color-orange: #ff9616; /* Add Entry tags */
+  --color-orange-bg: #fff2e4; /* Add Entry tags background */
+  --color-orange-border: #ffc279; /* Add Entry tags border */
+  --color-green: #16c91d; /* Export button */
+  
+  /* Sentiment Colors */
+  --color-positive: #43a047; 
+  --color-neutral: #ffc107;  
+  --color-negative: #f44336; 
+  
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-full: 50px;
+}
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-bg); /* Apply background here */
+  color: var(--color-text);
+  line-height: 1.6;
+  min-height: 100vh; /* Make body at least full screen height */
+  display: flex; 
+  flex-direction: column; 
+}
+
+#root {
+  flex-grow: 1; /* Allow root div to grow and fill body */
+  display: flex;
+  flex-direction: column;
+  width: 100%; /* Ensure root takes full width */
+}
+
+h1, h2, h3, h4, h5, h6 {
+ 
+  font-family: var(--font-body); 
+  font-weight: 700; /* Bold */
+  color: var(--color-primary);
+  margin-bottom: 1rem;
+}
+
+
+.decorative-heading {
+    font-family: var(--font-heading);
+    font-size: 48px; 
+    line-height: 1.1;
+    color: var(--color-primary);
+}
+
+.sub-heading {
+  font-family: var(--font-body);
+  font-weight: 300; 
+  font-size: 24px;
+  color: var(--color-text-dark);
+  margin-bottom: 1.5rem;
+}
+
+a {
+  text-decoration: none;
+  color: var(--color-primary);
+  transition: color 0.2s ease;
+}
+a:hover {
+  color: var(--color-primary-light);
+}
+
+img {
+  max-width: 100%;
+  display: block; 
+}

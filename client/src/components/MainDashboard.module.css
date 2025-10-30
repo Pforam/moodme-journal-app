@@ -1,0 +1,121 @@
+/* src/components/MainDashboard.module.css */
+
+.dashboardContainer {
+  padding: 20px 0; /* Add some padding top/bottom */
+}
+
+.welcomeHeading {
+  font-family: var(--font-heading); /* Nerko One */
+  font-size: 48px;
+  color: var(--color-primary);
+  line-height: 1.1;
+  margin-bottom: 5px; /* Reduce space */
+}
+
+.subHeading {
+  font-family: var(--font-body);
+  font-weight: 300; /* Light */
+  font-size: 24px;
+  color: var(--color-text-dark);
+  margin-bottom: 30px; /* Space before cards */
+}
+
+.layoutGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* Creates three columns */
+  grid-template-rows: auto auto; /* Two rows */
+  gap: 30px; /* Space between grid items */
+  /* Define grid areas for easier placement */
+  grid-template-areas:
+    "today chart chart"
+    "streak positive average";
+}
+
+/* Base card style */
+.statBox {
+  border-radius: var(--radius-xl); /* 20px */
+  padding: 25px;
+  border: 3px solid transparent; /* Base border */
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Center content horizontally */
+  justify-content: center; /* Center content vertically */
+  text-align: center;
+}
+
+/* Specific card styles based on Figma */
+.todayCard {
+  grid-area: today; /* Place in the 'today' grid area */
+  background: var(--color-yellow-gradient);
+  border-color: var(--color-yellow);
+}
+.todayCard h2 { /* "Today's Mood" */
+  font-size: 24px;
+  font-weight: 600; /* SemiBold */
+  color: var(--color-text-dark);
+  margin-bottom: 10px;
+}
+.todayCard h3 { /* The actual mood */
+  font-size: 24px; /* Figma uses light, let's try that */
+  font-weight: 300; /* Light */
+  color: var(--color-text-dark);
+  margin-bottom: 20px;
+}
+.todayCard button { /* "Add Entry" button */
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  border-radius: var(--radius-md); /* 10px */
+  font-size: 22px;
+  font-weight: 700; /* Bold */
+  padding: 8px 30px; /* Adjust padding */
+}
+
+.streakCard {
+  grid-area: streak;
+  background: linear-gradient(90deg, #FAF5FF 0%, #F3E8FF 100%); /* Purple gradient */
+  border-color: var(--color-primary);
+}
+.streakCard h2 { font-size: 24px; font-weight: 400; color: var(--color-text-dark); margin-bottom: 15px; }
+.streakCard .streakValue { /* Contains number + fire */
+  font-size: 70px;
+  font-weight: 600; /* SemiBold */
+  color: var(--color-primary);
+  margin-bottom: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.streakCard .streakValue span { /* The fire emoji */
+  font-size: 50px; /* Slightly smaller fire */
+  margin-left: 5px;
+}
+.streakCard p { font-size: 20px; font-weight: 400; color: var(--color-text-dark); }
+
+.positiveCard {
+  grid-area: positive;
+  background: linear-gradient(90deg, #F8FAFC 0%, #F1F5F9 100%); /* Blue gradient */
+  border-color: var(--color-blue);
+}
+.positiveCard h2 { font-size: 24px; font-weight: 400; color: var(--color-text-dark); margin-bottom: 10px; }
+.positiveCard h3 { font-size: 70px; font-weight: 600; color: var(--color-blue); }
+
+.averageCard {
+  grid-area: average;
+  background: linear-gradient(90deg, #F8FAFC 0%, #F1F5F9 100%); /* Blue gradient */
+  border-color: var(--color-blue);
+}
+.averageCard h2 { font-size: 24px; font-weight: 400; color: var(--color-text-dark); margin-bottom: 10px; }
+.averageCard h3 { font-size: 70px; font-weight: 600; color: var(--color-blue); }
+
+.chartContainer {
+  grid-area: chart; /* Place in the 'chart' grid area */
+  background: linear-gradient(112deg, #FAF5FF 0%, #FCF1F3 100%); /* Pink gradient */
+  border: 3px solid var(--color-pink);
+  border-radius: var(--radius-xl);
+  padding: 25px;
+}
+.chartContainer h2 {
+  font-size: 24px;
+  font-weight: 600; /* SemiBold */
+  color: var(--color-text-dark);
+}

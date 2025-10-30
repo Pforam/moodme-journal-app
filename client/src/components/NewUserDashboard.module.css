@@ -1,0 +1,122 @@
+.dashboardContainer {
+  padding: 20px 0;
+}
+
+.welcomeHeading {
+  font-family: var(--font-heading);
+  font-size: 48px;
+  color: var(--color-primary);
+  line-height: 1.1;
+  margin-bottom: 5px;
+}
+
+.subHeading {
+  font-family: var(--font-body);
+  font-weight: 300; /* Light */
+  font-size: 24px;
+  color: var(--color-text-dark);
+  margin-bottom: 30px;
+}
+
+.layoutGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: auto auto;
+  gap: 30px;
+  grid-template-areas:
+    "today chart chart"
+    "streak positive average";
+}
+
+.statBox {
+  border-radius: var(--radius-xl);
+  padding: 25px;
+  border: 3px solid transparent;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+/* Grayed out placeholder value */
+.placeholderValue {
+  color: var(--color-placeholder); /* Gray */
+}
+
+/* Specific card styles */
+.todayCard {
+  grid-area: today;
+  background: var(--color-yellow-gradient);
+  border-color: var(--color-yellow);
+}
+.todayCard h2 { font-size: 24px; font-weight: 600; color: var(--color-text-dark); margin-bottom: 10px; }
+.todayCard h3 { font-size: 24px; font-weight: 300; color: var(--color-text-dark); margin-bottom: 20px; }
+.todayCard button {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  border-radius: var(--radius-md);
+  font-size: 22px;
+  font-weight: 700;
+  padding: 8px 30px;
+}
+
+.streakCard {
+  grid-area: streak;
+  background: linear-gradient(90deg, #FAF5FF 0%, #F3E8FF 100%);
+  border-color: var(--color-primary);
+}
+.streakCard h2 { font-size: 24px; font-weight: 400; color: var(--color-text-dark); margin-bottom: 15px; }
+.streakCard .streakValue {
+  font-size: 70px;
+  font-weight: 600;
+  margin-bottom: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.streakCard .streakValue span { font-size: 50px; margin-left: 5px; }
+.streakCard p { font-size: 20px; font-weight: 400; color: var(--color-text-dark); }
+
+.positiveCard {
+  grid-area: positive;
+  background: linear-gradient(90deg, #F8FAFC 0%, #F1F5F9 100%);
+  border-color: var(--color-blue);
+}
+.positiveCard h2 { font-size: 24px; font-weight: 400; color: var(--color-text-dark); margin-bottom: 10px; }
+.positiveCard h3 { font-size: 70px; font-weight: 600; }
+
+.averageCard {
+  grid-area: average;
+  background: linear-gradient(90deg, #F8FAFC 0%, #F1F5F9 100%);
+  border-color: var(--color-blue);
+}
+.averageCard h2 { font-size: 24px; font-weight: 400; color: var(--color-text-dark); margin-bottom: 10px; }
+.averageCard h3 { font-size: 70px; font-weight: 600; }
+
+.chartContainer {
+  grid-area: chart;
+  background: linear-gradient(112deg, #FAF5FF 0%, #FCF1F3 100%);
+  border: 3px solid var(--color-pink);
+  border-radius: var(--radius-xl);
+  padding: 25px;
+  /* Add min-height to prevent collapse */
+  min-height: 400px;
+  display: flex; /* Center placeholder text */
+  flex-direction: column; /* Center placeholder text */
+  /* justify-content: center; */ /* Center placeholder text */
+  /* align-items: center; */ /* Center placeholder text */
+}
+.chartContainer h2 {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--color-text-dark);
+}
+/* Style for placeholder chart area */
+.chartPlaceholder {
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-text-light);
+}

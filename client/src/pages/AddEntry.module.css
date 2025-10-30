@@ -1,0 +1,140 @@
+.pageHeading {
+    font-family: var(--font-heading); /* Nerko One */
+    font-size: 48px;
+    color: var(--color-primary); /* #8b5cf6 */
+    line-height: 1.1;
+    margin-bottom: 5px;
+}
+
+.pageSubHeading {
+    font-family: var(--font-body);
+    font-weight: 300; /* Inter-Light */
+    font-size: 24px;
+    color: var(--color-text-dark);
+    margin-bottom: 40px;
+}
+
+/* --- Section Card Containers --- */
+.sectionContainer {
+    background: linear-gradient(90deg, #F8FAFC 0%, #F1F5F9 100%); /* Light background gradient */
+    border-radius: var(--radius-xl); /* 20px */
+    padding: 20px;
+    margin-bottom: 30px;
+    border: 3px solid var(--color-blue); /* Subtle blue border */
+}
+
+/* Specific styling for the Description/Tags sections to remove the blue border */
+.descriptionSection {
+    border: none;
+    padding: 25px; /* Increase padding around the text area */
+    background: var(--color-white); /* Plain white background */
+    box-shadow: 0 4px 4.5px var(--color-shadow-blue); /* Subtle blue shadow */
+    border-radius: var(--radius-xl); /* 20px */
+    /* Ensure the height is decent */
+    min-height: 200px;
+}
+
+.tagsSection {
+    /* ... (Your existing tagsSection styles) ... */
+    border: none;
+    padding: 25px;
+    background: var(--color-white);
+    box-shadow: 0 4px 4.5px var(--color-shadow-blue);
+    border-radius: var(--radius-xl);
+}
+
+/* --- ADD THIS NEW STYLE FOR THE TEXT AREA --- */
+.descriptionTextarea {
+    width: 100%;
+    /* Remove default border since the parent container has a shadow/border look */
+    border: none; 
+    /* Match the font and size of the inputs */
+    font-family: var(--font-body);
+    font-size: 20px; 
+    font-weight: 500; /* Medium weight for placeholder text */
+
+    /* Make it fill the rest of the container height */
+    min-height: 140px; 
+    resize: vertical;
+    padding: 0; /* Remove default padding inside the textarea */
+    margin: 0; /* Remove default margin */
+}
+
+.descriptionTextarea::placeholder {
+    color: var(--color-placeholder);
+    font-weight: 500;
+}
+
+/* --- Mood Grid Styling (Emoji Cards) --- */
+.moodGrid {
+    display: grid;
+    /* This creates 7 columns with a minimum width of 100px */
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: 15px; /* Space between mood cards */
+    padding: 20px;
+}
+
+.moodCard {
+    height: 117px; /* From Figma */
+    border-radius: var(--radius-xl); /* 20px */
+    box-shadow: 0px 4px 4.5px var(--color-shadow-blue); /* Subtle blue shadow */
+    background-color: var(--color-white);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s;
+    border: 1px solid transparent; /* Ensure border doesn't shift layout */
+    padding: 5px;
+}
+
+.moodCard:hover {
+    transform: translateY(-2px);
+    box-shadow: 0px 6px 8px var(--color-shadow-blue);
+}
+
+.moodCard.selected {
+    background-color: var(--color-primary); /* Purple background when selected */
+    color: var(--color-white);
+    border: 1px solid var(--color-primary);
+}
+
+.moodEmoji {
+    font-size: 40px; /* Adjust emoji size */
+    margin-bottom: 5px;
+}
+
+.moodText {
+    font-size: 18px;
+    font-weight: 400; /* Inter-Regular */
+}
+
+/* --- Tag Buttons Styling --- */
+.tagGrid {
+    display: flex; /* Use flex to allow wrapping tags */
+    flex-wrap: wrap;
+    gap: 10px; /* Space between tags */
+    padding: 20px;
+}
+
+.tagButton {
+    /* Styles are mostly inherited from App.css, but we refine border/radius */
+    border-radius: var(--radius-full); /* Fully rounded corners (25px from Figma) */
+    font-size: 22px;
+    font-weight: 400; /* Regular */
+    padding: 10px 25px;
+    transition: all 0.2s;
+}
+
+/* Override App.css for submission button alignment */
+.saveButtonContainer {
+    display: flex;
+    justify-content: center;
+    padding-top: 30px;
+    padding-bottom: 100px; /* Add space for footer */
+}
+.saveButton {
+    width: 40%; /* Make it wider than the default submit button */
+    max-width: 400px;
+}

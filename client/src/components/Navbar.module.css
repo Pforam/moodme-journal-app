@@ -1,0 +1,100 @@
+.navbar {
+  background: var(--color-primary-gradient); 
+  height: 117px; 
+  padding: 0 24px; /* Adjust padding as needed */
+  display: flex;
+  align-items: center;
+  justify-content: space-between; 
+  position: sticky; /* Make it stick to the top */
+  top: 0;
+  z-index: 1000; /* Ensure it's above other content */
+}
+
+/* Logo styling (assuming you might add one later) */
+.logoLink {
+  /* Add styles if you put a logo image here */
+  font-family: var(--font-logo); /* Using Fredoka One */
+  font-size: 30px;
+  color: var(--color-white);
+  text-decoration: none;
+  margin-right: 40px; /* Space after logo */
+  /* Remove logo styles if you prefer just links */
+}
+
+/* Container for the navigation links */
+.navLinks {
+  display: flex;
+  align-items: center;
+  flex-grow: 1; /* Allow links to take up space */
+  justify-content: center; /* Center links for now */
+  gap: 40px; /* Space between links */
+}
+
+.navLink {
+  color: var(--color-white);
+  font-family: var(--font-body);
+  font-size: 24px; 
+  font-weight: 600; /* SemiBold */
+  text-decoration: none;
+  padding: 10px 15px;
+  border-radius: var(--radius-xl) var(--radius-xl) 0 0; /* Top rounded corners */
+  position: relative; /* Needed for the active state indicator */
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.navLink:hover {
+  background-color: rgba(255, 255, 255, 0.1); /* Subtle hover */
+}
+
+/* Active link style */
+.navLinkActive {
+  background-color: var(--color-white); /* White background */
+  color: var(--color-primary); /* Purple text */
+  font-weight: 700; /* Bold */
+  box-shadow: 0px -4px 6.1px var(--color-shadow-purple); /* Figma shadow */
+  /* Adjust height/position to look like Figma's tab */
+  margin-top: 41px; /* Push down to align with bottom */
+  height: 76px; 
+  display: flex; /* Center text vertically */
+  align-items: center; /* Center text vertically */
+}
+
+/* Profile section on the right */
+.profileSection {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* Space between icon and name */
+  color: var(--color-white);
+  font-family: var(--font-body);
+  font-size: 24px; /* From Figma */
+  font-weight: 600; /* SemiBold */
+}
+
+.profileIcon {
+  /* Basic placeholder for icon */
+  width: 39px;
+  height: 39px;
+  border-radius: 50%;
+  background-color: var(--color-white);
+  /* You can replace this with an actual icon component later */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
+/* Logout link styling (to look like other nav links) */
+.logoutLink {
+  color: var(--color-white);
+  font-family: var(--font-body);
+  font-size: 24px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  margin-left: 20px; /* Space before logout */
+  padding: 10px;
+}
+.logoutLink:hover {
+  text-decoration: underline;
+}
